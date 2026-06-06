@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.env
+.venv/
+
+# Model weights & checkpoints
+*.weights.h5
+*.h5
+*.keras
+*.pth
+*.pt
+checkpoints/
+epoch_weights/
+
+# Data files
+*.npy
+*.npz
+*.txt
+*.csv
+*.log
+*.json
+data/
+
+# Generated outputs
+output/
+*.png
+*.pdf
+*.jpg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Exceptions
+!requirements.txt
